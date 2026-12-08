@@ -29,7 +29,7 @@ jobs:
           node-version: 20
 
       - name: Run Automated Tests (CI Gate)
-        run: node --test frontend.test.js
+        run: node --test tests/frontend.test.js
 
       - name: Prepare static artifact (Build)
         run: |
